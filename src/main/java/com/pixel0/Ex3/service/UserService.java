@@ -7,11 +7,14 @@ import java.util.*;
 
 @Service
 public class UserService {
-    private final List<User> userList = Arrays.asList(
+    private final List<User> userList = new ArrayList<>(Arrays.asList(
             new User(1,"Siddharth",3,"CE"),
             new User(2,"Shubh",22,"CSE")
-        );
+        ));
     public List<User> getUserList(){
         return userList;
+    }
+    public void addUser(User user){
+        userList.add(user);
     }
 }

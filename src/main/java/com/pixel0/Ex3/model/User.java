@@ -25,4 +25,8 @@ public class User {
         this.age = age;
         this.stream = stream;
     }
+
+    public String getName(){
+        return name;
+    }
 }
